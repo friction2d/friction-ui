@@ -1,2 +1,4 @@
-# friction-ui
-Friction UI Framework
+# Friction UI Framework
+
+Core UI Framework for Friction.
+
